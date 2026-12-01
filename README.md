@@ -12,8 +12,6 @@ Kinesis Lotus 11 helps project leaders develop their judgment, use AI to support
 - **Lotus** represents growth, resilience, clarity, and the ability to flourish under challenging conditions.
 - **11** stands for eleven dimensions of leadership intelligence.
 
-![Kinesis Lotus 11 diagram showing the eleven dimensions and the shared leadership cycle](assets/kinesis-lotus-framework.svg)
-
 ## Applications poster
 
 <p align="center">
