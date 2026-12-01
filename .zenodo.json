@@ -1,0 +1,26 @@
+{
+  "title": "Kinesis Lotus 11: Leadership Intelligence Framework",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "<p>Kinesis Lotus 11 is a conceptual AI-powered leadership intelligence framework for people and human–robot project teams. Eleven dimensions guide leadership development, shared decision authority, workflow design, and evaluation. This framework includes synthetic AI evaluation scenarios, responsible-use guidance, and a framework illustration.</p>",
+  "creators": [
+    {
+      "name": "K11 Software Solutions LLC"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "leadership intelligence",
+    "leadership development",
+    "project leadership",
+    "human–robot teaming",
+    "responsible AI"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/K11-Software-Solutions/keyframe-11",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

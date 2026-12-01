@@ -8,6 +8,8 @@ Kinesis Lotus 11 helps project leaders develop their judgment, use AI to support
 - **Lotus** represents growth, resilience, clarity, and the ability to flourish under challenging conditions.
 - **11** stands for eleven dimensions of leadership intelligence.
 
+![Kinesis Lotus 11 diagram showing the eleven dimensions and the shared leadership cycle](assets/kinesis-lotus-framework.svg)
+
 ## Eleven dimensions of leadership intelligence
 
 | ID | Dimension | Focus | Application in an AI-supported project |
@@ -39,8 +41,20 @@ A project can have human-led, AI-led, and shared workstreams. A software agent m
 
 Kinesis Lotus 11 is a conceptual framework for leadership development, workflow design, and evaluation. Its applications are proposed and intended for testing in specific project settings.
 
+## Documentation
+
+- [AI evaluation scenarios](docs/ai-evaluation.md) provides synthetic cases for all eleven dimensions and a protocol for comparing leadership arrangements.
+- [Responsible-use guide](docs/responsible-use.md) covers decision authority, worker voice, data use, and human intervention.
+- [Keyframe 11](https://github.com/K11-Software-Solutions/keyframe-11) is the companion framework for workplace wellbeing.
+
+## Citing Kinesis Lotus 11
+
+> K11 Software Solutions LLC. *[Kinesis Lotus 11: Leadership Intelligence Framework](https://github.com/K11-Software-Solutions/kinesis-lotus-11)*.
+
+See [CITATION.cff](CITATION.cff) for machine-readable citation information and [.zenodo.json](.zenodo.json) for future archive metadata.
+
 ## License and brand
 
-The original framework text is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt the text, including for commercial use, under the terms of the license. For attribution, credit **Kinesis Lotus 11, K11 Software Solutions LLC**, link to the framework and license, and indicate any changes.
+The original framework text and illustration are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt them, including for commercial use, under the terms of the license. For attribution, credit **Kinesis Lotus 11, K11 Software Solutions LLC**, link to the framework and license, and indicate any changes.
 
 Brand rights in the **Kinesis Lotus 11** name and any associated logos are reserved. You may use the name to identify and attribute the framework. Any use of the brand to imply official affiliation or endorsement requires separate permission.

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Kinesis Lotus 11, please cite this conceptual framework."
+title: "Kinesis Lotus 11: Leadership Intelligence Framework"
+authors:
+  - name: "K11 Software Solutions LLC"
+license: CC-BY-4.0
+url: "https://github.com/K11-Software-Solutions/kinesis-lotus-11"
+repository-code: "https://github.com/K11-Software-Solutions/kinesis-lotus-11"
+abstract: "A conceptual AI-powered leadership intelligence framework for people and human–robot project teams. Eleven dimensions guide leadership development, shared decision authority, workflow design, and evaluation."
+keywords:
+  - leadership intelligence
+  - leadership development
+  - project leadership
+  - human–robot teaming
+  - responsible AI
+preferred-citation:
+  type: report
+  title: "Kinesis Lotus 11: Leadership Intelligence Framework"
+  authors:
+    - name: "K11 Software Solutions LLC"
+  url: "https://github.com/K11-Software-Solutions/kinesis-lotus-11"

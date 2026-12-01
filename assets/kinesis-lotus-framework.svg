@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="554" viewBox="0 0 960 554" role="img" aria-labelledby="title desc">
+  <title id="title">Kinesis Lotus 11 leadership intelligence framework</title>
+  <desc id="desc">Eleven dimensions grouped into Develop judgment, Lead the work, and Grow the team. The project cycle sets decision authority, coordinates work and handoffs, and reviews outcomes. A named human project owner remains accountable.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .heading { fill: #142f2b; font-size: 44px; font-weight: 750; letter-spacing: -1.5px; }
+    .subtitle { fill: #3d5e57; font-size: 18px; }
+    .card-title { fill: #fffdf8; font-size: 19px; font-weight: 700; }
+    .id { fill: #496b61; font-size: 13px; font-weight: 750; }
+    .dimension { fill: #142f2b; font-size: 16px; font-weight: 600; }
+    .step-title { fill: #142f2b; font-size: 17px; font-weight: 700; }
+    .step-note { fill: #3d5e57; font-size: 14px; }
+    .footer { fill: #3d5e57; font-size: 15px; }
+  </style>
+  <rect width="960" height="554" rx="30" fill="#f6f8f1"/>
+  <path d="M784 105c32-3 43-25 45-51 18 8 29 25 29 44 0-19 11-36 29-44 2 26 13 48 45 51-24 14-52 15-74 1-22 14-50 13-74-1Z"
+        fill="#d9e9de" stroke="#608e7c" stroke-width="1.8"/>
+  <path d="M858 104c-19-19-19-44 0-67 19 23 19 48 0 67Z"
+        fill="#f4ddcc" stroke="#a65b45" stroke-width="1.8"/>
+  <text class="heading" x="40" y="71">Kinesis Lotus 11</text>
+  <text class="subtitle" x="42" y="108">AI-powered leadership intelligence for people and project teams</text>
+  <path d="M40 131h880" stroke="#cedbd0"/>
+
+  <g>
+    <rect x="40" y="153" width="280" height="237" rx="16" fill="#fffdf8" stroke="#d4e0d7"/>
+    <path d="M56 153h248a16 16 0 0 1 16 16v33H40v-33a16 16 0 0 1 16-16Z" fill="#245b50"/>
+    <text class="card-title" x="58" y="184">Develop judgment</text>
+    <text class="id" x="58" y="235">K01</text><text class="dimension" x="100" y="235">Self-Awareness</text>
+    <text class="id" x="58" y="268">K02</text><text class="dimension" x="100" y="268">Emotional Intelligence</text>
+    <text class="id" x="58" y="301">K03</text><text class="dimension" x="100" y="301">Cognitive Intelligence</text>
+  </g>
+  <g>
+    <rect x="340" y="153" width="280" height="237" rx="16" fill="#fffdf8" stroke="#d4e0d7"/>
+    <path d="M356 153h248a16 16 0 0 1 16 16v33H340v-33a16 16 0 0 1 16-16Z" fill="#194b44"/>
+    <text class="card-title" x="358" y="184">Lead the work</text>
+    <text class="id" x="358" y="235">K04</text><text class="dimension" x="400" y="235">Strategic Intelligence</text>
+    <text class="id" x="358" y="268">K05</text><text class="dimension" x="400" y="268">Decision Intelligence</text>
+    <text class="id" x="358" y="301">K06</text><text class="dimension" x="400" y="301">Adaptive Intelligence</text>
+    <text class="id" x="358" y="334">K07</text><text class="dimension" x="400" y="334">Social Intelligence</text>
+    <text class="id" x="358" y="367">K08</text><text class="dimension" x="400" y="367">Communication Intelligence</text>
+  </g>
+  <g>
+    <rect x="640" y="153" width="280" height="237" rx="16" fill="#fffdf8" stroke="#d4e0d7"/>
+    <path d="M656 153h248a16 16 0 0 1 16 16v33H640v-33a16 16 0 0 1 16-16Z" fill="#245b50"/>
+    <text class="card-title" x="658" y="184">Grow the team</text>
+    <text class="id" x="658" y="235">K09</text><text class="dimension" x="700" y="235">Innovation Intelligence</text>
+    <text class="id" x="658" y="268">K10</text><text class="dimension" x="700" y="268">Collective Intelligence</text>
+    <text class="id" x="658" y="301">K11</text><text class="dimension" x="700" y="301">Ethical Intelligence</text>
+  </g>
+
+  <rect x="40" y="414" width="880" height="84" rx="16" fill="#e2eee4"/>
+  <text class="step-title" x="58" y="449">Set decision authority</text>
+  <text class="step-note" x="58" y="474">Define scope and escalation points</text>
+  <path d="M311 456h24m-7-7 7 7-7 7" fill="none" stroke="#608e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="step-title" x="358" y="449">Coordinate and hand off</text>
+  <text class="step-note" x="358" y="474">Keep people and plans in sync</text>
+  <path d="M611 456h24m-7-7 7 7-7 7" fill="none" stroke="#608e7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="step-title" x="658" y="449">Review and adapt</text>
+  <text class="step-note" x="658" y="474">Use outcomes and worker feedback</text>
+  <text class="footer" x="42" y="530">A named human project owner remains accountable for goals, authority, and consequential trade-offs.</text>
+</svg>
