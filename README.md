@@ -39,3 +39,8 @@ A project can have human-led, AI-led, and shared workstreams. A software agent m
 
 Kinesis Lotus 11 is a conceptual framework for leadership development, workflow design, and evaluation. Its applications are proposed and intended for testing in specific project settings.
 
+## License and brand
+
+The original framework text is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt the text, including for commercial use, under the terms of the license. For attribution, credit **Kinesis Lotus 11, K11 Software Solutions LLC**, link to the framework and license, and indicate any changes.
+
+Brand rights in the **Kinesis Lotus 11** name and any associated logos are reserved. You may use the name to identify and attribute the framework. Any use of the brand to imply official affiliation or endorsement requires separate permission.
