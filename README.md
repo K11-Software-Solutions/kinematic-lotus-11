@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/kinesis-lotus-11-square-pink.png" width="200" height="200" alt="Kinesis Lotus 11 lotus logo with a muted pink inner petal">
+</p>
+
 # Kinesis Lotus 11
 
 **An AI-powered leadership intelligence framework for people and human–robot project teams.**
