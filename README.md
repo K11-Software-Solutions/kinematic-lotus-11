@@ -1,0 +1,41 @@
+# Kinesis Lotus 11
+
+**An AI-powered leadership intelligence framework for people and human–robot project teams.**
+
+Kinesis Lotus 11 helps project leaders develop their judgment, use AI to support planning and reflection, and decide how people, AI agents, and robots should share responsibility for project work. Its eleven dimensions give teams a common language for developing leaders and evaluating how decisions, coordination, and handoffs work in practice.
+
+- **Kinesis** represents movement, activity, and continuous transformation.
+- **Lotus** represents growth, resilience, clarity, and the ability to flourish under challenging conditions.
+- **11** stands for eleven dimensions of leadership intelligence.
+
+## Eleven dimensions of leadership intelligence
+
+| ID | Dimension | Focus | Application in an AI-supported project |
+| --- | --- | --- | --- |
+| K01 | Self-Awareness | Understanding strengths, limitations and biases | Project leads examine their assumptions. AI systems state their capabilities, uncertainty, and operating limits. |
+| K02 | Emotional Intelligence | Empathy and emotional regulation | People practice listening and responding under pressure. AI systems acknowledge concerns people raise and offer a human handoff. |
+| K03 | Cognitive Intelligence | Critical thinking and intellectual clarity | The team distinguishes evidence from assumptions and tests the reasoning behind a plan. |
+| K04 | Strategic Intelligence | Vision and long-term thinking | Project leads set priorities. AI helps sequence work around goals, dependencies, and milestones. |
+| K05 | Decision Intelligence | Informed judgment under uncertainty | The team compares options and trade-offs. AI agents escalate decisions outside their authority. |
+| K06 | Adaptive Intelligence | Navigating complexity and change | People and systems revise plans as conditions change and inform everyone affected. |
+| K07 | Social Intelligence | Interpersonal and organizational awareness | The team considers roles, responsibilities, and stated working preferences when assigning or coordinating work. |
+| K08 | Communication Intelligence | Influence, dialogue and conflict resolution | Leads explain decisions and invite questions. AI can summarize different views and surface unresolved disagreements. |
+| K09 | Innovation Intelligence | Creativity and transformative thinking | People and AI propose alternative workflows. The team chooses which ideas to test and how to evaluate them. |
+| K10 | Collective Intelligence | Collaboration and empowering others | The team draws on different perspectives, shares progress, and confirms that handoffs are complete. |
+| K11 | Ethical Intelligence | Integrity, responsibility and accountability | The project owner defines authority and oversight. The team records consequential decisions and checks that people can intervene. |
+
+## How leadership is shared
+
+A project can have human-led, AI-led, and shared workstreams. A software agent might coordinate dependencies, or a physical robot might sequence material deliveries. For each workstream, the project owner defines which decisions the lead may make, when a person must approve a change, and who can pause or take over. The human project owner remains accountable for project goals, authority, and consequential trade-offs.
+
+**Example.** During an equipment installation, a mobile robot leads material staging. It can resequence deliveries within the agreed schedule and operating area. If the revised sequence would delay a required inspection, the robot flags the conflict, explains the available options, and hands the decision to the human project lead.
+
+## Apply the framework
+
+1. Choose a workstream and identify the leadership dimensions most relevant to it.
+2. Assign decision authority and document when the lead should ask for input, escalate, or hand over control.
+3. Define what good performance looks like. For example, track completion time, rework, missed handoffs, whether people understood who could decide, and whether they could intervene.
+4. Review the evidence with the team and revise the workflow or the authority assigned to the lead.
+
+Kinesis Lotus 11 is a conceptual framework for leadership development, workflow design, and evaluation. Its applications are proposed and intended for testing in specific project settings.
+
