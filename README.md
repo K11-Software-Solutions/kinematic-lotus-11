@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/kinesis-lotus-11-stacked-pink.png" width="640" alt="Kinesis Lotus 11. Cultivating Intelligence. Transforming Leadership.">
+  <img src="assets/kinesis-lotus-11-research-banner.png" width="640" alt="Kinesis Lotus 11. AI-powered leadership intelligence. A research framework for human–robot project teams. K11 Software Solutions LLC. Framework CC BY 4.0.">
 </p>
 
 # Kinesis Lotus 11
