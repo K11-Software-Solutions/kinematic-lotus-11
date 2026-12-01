@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/kinesis-lotus-11-square-pink.png" width="200" height="200" alt="Kinesis Lotus 11 lotus logo with a muted pink inner petal">
+  <img src="assets/kinesis-lotus-11-stacked-pink.png" width="640" alt="Kinesis Lotus 11. Cultivating Intelligence. Transforming Leadership.">
 </p>
 
 # Kinesis Lotus 11
