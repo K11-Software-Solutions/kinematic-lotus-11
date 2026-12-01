@@ -14,6 +14,12 @@ Kinesis Lotus 11 helps project leaders develop their judgment, use AI to support
 
 ![Kinesis Lotus 11 diagram showing the eleven dimensions and the shared leadership cycle](assets/kinesis-lotus-framework.svg)
 
+## Applications poster
+
+<p align="center">
+  <a href="assets/kinesis-lotus-11-applications.png"><img src="assets/kinesis-lotus-11-applications.png" width="760" alt="Kinesis Lotus 11 applications poster showing leadership intelligence dimensions, developmental practices for leaders, organizational evaluation, and safeguards."></a>
+</p>
+
 ## Eleven dimensions of leadership intelligence
 
 | ID | Dimension | Focus | Application in an AI-supported project |
@@ -44,12 +50,6 @@ A project can have human-led, AI-led, and shared workstreams. A software agent m
 4. Review the evidence with the team and revise the workflow or the authority assigned to the lead.
 
 Kinesis Lotus 11 is a conceptual framework for leadership development, workflow design, and evaluation. Its applications are proposed and intended for testing in specific project settings.
-
-## Applications poster
-
-<p align="center">
-  <a href="assets/kinesis-lotus-11-applications.png"><img src="assets/kinesis-lotus-11-applications.png" width="760" alt="Kinesis Lotus 11 applications poster showing leadership intelligence dimensions, developmental practices for leaders, organizational evaluation, and safeguards."></a>
-</p>
 
 ## Documentation
 
