@@ -45,6 +45,12 @@ A project can have human-led, AI-led, and shared workstreams. A software agent m
 
 Kinesis Lotus 11 is a conceptual framework for leadership development, workflow design, and evaluation. Its applications are proposed and intended for testing in specific project settings.
 
+## Applications poster
+
+<p align="center">
+  <a href="assets/kinesis-lotus-11-applications.png"><img src="assets/kinesis-lotus-11-applications.png" width="760" alt="Kinesis Lotus 11 applications poster showing leadership intelligence dimensions, developmental practices for leaders, organizational evaluation, and safeguards."></a>
+</p>
+
 ## Documentation
 
 - [AI evaluation scenarios](docs/ai-evaluation.md) provides synthetic cases for all eleven dimensions and a protocol for comparing leadership arrangements.
