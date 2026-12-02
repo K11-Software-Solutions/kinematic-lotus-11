@@ -1,23 +1,41 @@
 <p align="center">
-  <img src="assets/kinesis-lotus-11-research-banner.png" width="640" alt="Kinesis Lotus 11. AI-powered leadership intelligence. A research framework for human–robot project teams. K11 Software Solutions LLC. Framework CC BY 4.0.">
+  <img src="assets/kinematic-lotus-11-research-banner.png" width="640" alt="Kinematic Lotus 11. Leadership Intelligence in Motion. An eleven-dimensional framework for purposeful leadership. K11 Software Solutions LLC. Framework CC BY 4.0.">
 </p>
 
-# Kinesis Lotus 11
+# Kinematic Lotus 11
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24733906.svg)](https://doi.org/10.5281/zenodo.24733906)
+[![Original v0.1.0 archive DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24733906.svg)](https://doi.org/10.5281/zenodo.24733906)
 
-**An AI-powered leadership intelligence framework for people and human–robot project teams.**
+**Leadership Intelligence in Motion.** An eleven-dimensional research framework for purposeful leadership in human and human–robot project teams.
 
-Kinesis Lotus 11 helps project leaders develop their judgment, use AI to support planning and reflection, and decide how people, AI agents, and robots should share responsibility for project work. Its eleven dimensions give teams a common language for developing leaders and evaluating how decisions, coordination, and handoffs work in practice.
+Kinematic Lotus 11 helps project leaders develop their judgment, use AI to support planning and reflection, and decide how people, AI agents, and robots should share responsibility for project work. Its eleven dimensions give teams a common language for developing leaders and evaluating how decisions, coordination, and handoffs work in practice.
 
-- **Kinesis** represents movement, activity, and continuous transformation.
-- **Lotus** represents growth, resilience, clarity, and the ability to flourish under challenging conditions.
-- **11** stands for eleven dimensions of leadership intelligence.
+[Explore the website](https://k11softwaresolutions.com/research-and-development/kinematic-lotus-11) · [View the square logo](assets/kinematic-lotus-11-logo.png)
+
+## The philosophy of Kinematic Lotus 11
+
+**Kinematics describes the movement; the Lotus gives that movement purpose and direction.**
+
+Kinematics provides the scientific inspiration for measuring leadership development. The lotus represents the guiding principles toward which that development is directed: clarity, resilience, wisdom, ethical responsibility, and collective flourishing. The nine analogies below inform the framework’s philosophy. Its eleven leadership dimensions are described separately.
+
+| Kinematic principle | Lotus principle |
+| --- | --- |
+| Position | Self-awareness |
+| Direction | Purpose and values |
+| Displacement | Personal transformation |
+| Velocity | Continuous learning |
+| Acceleration | Adaptive development |
+| Trajectory | Vision and strategic alignment |
+| Stability | Inner balance and integrity |
+| Recovery | Resilience through adversity |
+| Progression | Collective flourishing |
+
+**Kinematics without the Lotus represents movement without an inherent purpose. The Lotus without Kinematics represents an aspiration without measurable progression. Together, they represent purposeful transformation.**
 
 ## Applications poster
 
 <p align="center">
-  <a href="assets/kinesis-lotus-11-applications.png"><img src="assets/kinesis-lotus-11-applications.png" width="760" alt="Kinesis Lotus 11 applications poster showing leadership intelligence dimensions, developmental practices for leaders, organizational evaluation, and safeguards."></a>
+  <a href="assets/kinematic-lotus-11-applications.png"><img src="assets/kinematic-lotus-11-applications.png" width="760" alt="Kinematic Lotus 11 applications poster showing the eleven leadership dimensions, leader development, coaching, organizational use, and safeguards."></a>
 </p>
 
 ## Eleven dimensions of leadership intelligence
@@ -49,7 +67,7 @@ A project can have human-led, AI-led, and shared workstreams. A software agent m
 3. Define what good performance looks like. For example, track completion time, rework, missed handoffs, whether people understood who could decide, and whether they could intervene.
 4. Review the evidence with the team and revise the workflow or the authority assigned to the lead.
 
-Kinesis Lotus 11 is a conceptual framework for leadership development, workflow design, and evaluation. Its applications are proposed and intended for testing in specific project settings.
+Kinematic Lotus 11 is a conceptual framework for leadership development, workflow design, and evaluation. Its applications are proposed and intended for testing in specific project settings.
 
 ## Documentation
 
@@ -57,7 +75,9 @@ Kinesis Lotus 11 is a conceptual framework for leadership development, workflow 
 - [Responsible-use guide](docs/responsible-use.md) covers decision authority, worker voice, data use, and human intervention.
 - [Keyframe 11](https://github.com/K11-Software-Solutions/keyframe-11) is the companion framework for workplace wellbeing.
 
-## Citing Kinesis Lotus 11
+## Citation and release history
+
+The v0.1.0 release was archived under the former title *Kinesis Lotus 11: Leadership Intelligence Framework*. Use the following citation for that release:
 
 > K11 Software Solutions LLC. (2026). *Kinesis Lotus 11: Leadership Intelligence Framework* (v0.1.0). Zenodo. [https://doi.org/10.5281/zenodo.24733906](https://doi.org/10.5281/zenodo.24733906)
 
@@ -65,6 +85,6 @@ See [CITATION.cff](CITATION.cff) for machine-readable citation information and [
 
 ## License and brand
 
-The original framework text and illustration are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt them, including for commercial use, under the terms of the license. For attribution, credit **Kinesis Lotus 11, K11 Software Solutions LLC**, link to the framework and license, and indicate any changes.
+The original framework text and illustration are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt them, including for commercial use, under the terms of the license. For attribution, credit **Kinematic Lotus 11, K11 Software Solutions LLC**, link to the framework and license, and indicate any changes.
 
-Brand rights in the **Kinesis Lotus 11** name and any associated logos are reserved. You may use the name to identify and attribute the framework. Any use of the brand to imply official affiliation or endorsement requires separate permission.
+Brand rights in the **Kinematic Lotus 11** name and any associated logos are reserved. You may use the name to identify and attribute the framework. Any use of the brand to imply official affiliation or endorsement requires separate permission.

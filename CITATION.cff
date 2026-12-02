@@ -1,14 +1,12 @@
 cff-version: 1.2.0
-message: "If you use Kinesis Lotus 11, please cite this conceptual framework."
-title: "Kinesis Lotus 11: Leadership Intelligence Framework"
-version: "0.1.0"
-doi: 10.5281/zenodo.24733906
+message: "Kinematic Lotus 11 is the current framework name. Cite the preferred citation when referencing the archived v0.1.0 release."
+title: "Kinematic Lotus 11: Leadership Intelligence Framework"
 authors:
   - name: "K11 Software Solutions LLC"
 license: CC-BY-4.0
-url: "https://github.com/K11-Software-Solutions/kinesis-lotus-11"
-repository-code: "https://github.com/K11-Software-Solutions/kinesis-lotus-11"
-abstract: "A conceptual AI-powered leadership intelligence framework for people and human–robot project teams. Eleven dimensions guide leadership development, shared decision authority, workflow design, and evaluation."
+url: "https://k11softwaresolutions.com/research-and-development/kinematic-lotus-11"
+repository-code: "https://github.com/K11-Software-Solutions/kinematic-lotus-11"
+abstract: "A conceptual eleven-dimensional framework for purposeful leadership in human and human–robot project teams. Kinematics inspires the evaluation of development over time, and lotus principles give it direction."
 keywords:
   - leadership intelligence
   - leadership development
@@ -22,4 +20,4 @@ preferred-citation:
   doi: 10.5281/zenodo.24733906
   authors:
     - name: "K11 Software Solutions LLC"
-  url: "https://github.com/K11-Software-Solutions/kinesis-lotus-11"
+  url: "https://doi.org/10.5281/zenodo.24733906"

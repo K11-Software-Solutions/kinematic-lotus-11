@@ -1,6 +1,6 @@
 # Responsible use in human–AI and human–robot projects
 
-Kinesis Lotus 11 is a conceptual framework for leadership development, workflow design, and evaluation. The scope of an AI system's leadership comes from the authority assigned to a specific workstream. A named human project owner remains accountable for project goals, decision boundaries, and consequential trade-offs.
+Kinematic Lotus 11 is a conceptual framework for leadership development, workflow design, and evaluation. The scope of an AI system's leadership comes from the authority assigned to a specific workstream. A named human project owner remains accountable for project goals, decision boundaries, and consequential trade-offs.
 
 ## Decision authority
 
