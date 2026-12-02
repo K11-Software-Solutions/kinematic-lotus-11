@@ -4,6 +4,8 @@
 
 # Kinesis Lotus 11
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24733906.svg)](https://doi.org/10.5281/zenodo.24733906)
+
 **An AI-powered leadership intelligence framework for people and human–robot project teams.**
 
 Kinesis Lotus 11 helps project leaders develop their judgment, use AI to support planning and reflection, and decide how people, AI agents, and robots should share responsibility for project work. Its eleven dimensions give teams a common language for developing leaders and evaluating how decisions, coordination, and handoffs work in practice.
@@ -57,9 +59,9 @@ Kinesis Lotus 11 is a conceptual framework for leadership development, workflow 
 
 ## Citing Kinesis Lotus 11
 
-> K11 Software Solutions LLC. *[Kinesis Lotus 11: Leadership Intelligence Framework](https://github.com/K11-Software-Solutions/kinesis-lotus-11)*.
+> K11 Software Solutions LLC. (2026). *Kinesis Lotus 11: Leadership Intelligence Framework* (v0.1.0). Zenodo. [https://doi.org/10.5281/zenodo.24733906](https://doi.org/10.5281/zenodo.24733906)
 
-See [CITATION.cff](CITATION.cff) for machine-readable citation information and [.zenodo.json](.zenodo.json) for future archive metadata.
+See [CITATION.cff](CITATION.cff) for machine-readable citation information and [.zenodo.json](.zenodo.json) for archive metadata.
 
 ## License and brand
 
