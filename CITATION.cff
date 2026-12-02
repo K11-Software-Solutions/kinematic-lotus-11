@@ -1,6 +1,8 @@
 cff-version: 1.2.0
-message: "Kinematic Lotus 11 is the current framework name. Cite the preferred citation when referencing the archived v0.1.0 release."
+message: "Cite the archived v0.1.1 release using the preferred citation. The original v0.1.0 citation is listed separately."
 title: "Kinematic Lotus 11: Leadership Intelligence Framework"
+version: "0.1.1"
+doi: 10.5281/zenodo.24740186
 authors:
   - name: "K11 Software Solutions LLC"
 license: CC-BY-4.0
@@ -15,9 +17,23 @@ keywords:
   - responsible AI
 preferred-citation:
   type: report
-  title: "Kinesis Lotus 11: Leadership Intelligence Framework"
-  version: "0.1.0"
-  doi: 10.5281/zenodo.24733906
+  title: "Kinematic Lotus 11: Leadership Intelligence Framework"
+  version: "0.1.1"
+  doi: 10.5281/zenodo.24740186
   authors:
     - name: "K11 Software Solutions LLC"
-  url: "https://doi.org/10.5281/zenodo.24733906"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  url: "https://doi.org/10.5281/zenodo.24740186"
+references:
+  - type: report
+    title: "Kinesis Lotus 11: Leadership Intelligence Framework"
+    version: "0.1.0"
+    doi: 10.5281/zenodo.24733906
+    authors:
+      - name: "K11 Software Solutions LLC"
+    year: 2026
+    publisher:
+      name: "Zenodo"
+    url: "https://doi.org/10.5281/zenodo.24733906"

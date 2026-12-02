@@ -4,7 +4,7 @@
 
 # Kinematic Lotus 11
 
-[![Original v0.1.0 archive DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24733906.svg)](https://doi.org/10.5281/zenodo.24733906)
+[![v0.1.1 archive DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24740186.svg)](https://doi.org/10.5281/zenodo.24740186)
 
 **Leadership Intelligence in Motion.** An eleven-dimensional research framework for purposeful leadership in human and human–robot project teams.
 
@@ -77,9 +77,17 @@ Kinematic Lotus 11 is a conceptual framework for leadership development, workflo
 
 ## Citation and release history
 
-The v0.1.0 release was archived under the former title *Kinesis Lotus 11: Leadership Intelligence Framework*. Use the following citation for that release:
+### v0.1.1 · Kinematic Lotus 11
+
+> K11 Software Solutions LLC. (2026). *Kinematic Lotus 11: Leadership Intelligence Framework* (v0.1.1). Zenodo. [https://doi.org/10.5281/zenodo.24740186](https://doi.org/10.5281/zenodo.24740186)
+
+[GitHub release v0.1.1](https://github.com/K11-Software-Solutions/kinematic-lotus-11/releases/tag/v0.1.1)
+
+### v0.1.0 · Original release
 
 > K11 Software Solutions LLC. (2026). *Kinesis Lotus 11: Leadership Intelligence Framework* (v0.1.0). Zenodo. [https://doi.org/10.5281/zenodo.24733906](https://doi.org/10.5281/zenodo.24733906)
+
+[GitHub release v0.1.0](https://github.com/K11-Software-Solutions/kinematic-lotus-11/releases/tag/v0.1.0)
 
 See [CITATION.cff](CITATION.cff) for machine-readable citation information and [.zenodo.json](.zenodo.json) for archive metadata.
 
