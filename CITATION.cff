@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use Kinesis Lotus 11, please cite this conceptual framework."
 title: "Kinesis Lotus 11: Leadership Intelligence Framework"
+version: "0.1.0"
+doi: 10.5281/zenodo.24733906
 authors:
   - name: "K11 Software Solutions LLC"
 license: CC-BY-4.0
@@ -16,6 +18,8 @@ keywords:
 preferred-citation:
   type: report
   title: "Kinesis Lotus 11: Leadership Intelligence Framework"
+  version: "0.1.0"
+  doi: 10.5281/zenodo.24733906
   authors:
     - name: "K11 Software Solutions LLC"
   url: "https://github.com/K11-Software-Solutions/kinesis-lotus-11"
